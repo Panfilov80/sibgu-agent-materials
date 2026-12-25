@@ -1,0 +1,10 @@
+{
+  "output": "итоговый-отчет-по-проекту.docx",
+  "source": "итоговый-отчет-по-проекту.build.cjs",
+  "skill": "word",
+  "assets": [
+    "схема-взаимодействия-агентов.png"
+  ],
+  "build": "multitool-node итоговый-отчет-по-проекту.build.cjs",
+  "verify": "multitool-node --skill word verify.cjs итоговый-отчет-по-проекту.docx"
+}
